@@ -1,0 +1,81 @@
+UnlockLab Lab-Only Evaluation License v1.0
+=========================================
+
+NOTICE
+------
+This is a custom, restrictive license text prepared for a controlled
+laboratory/evaluation context. It is NOT an OSI-approved open-source license,
+is not a substitute for legal advice, and must not be represented as MIT,
+Apache-2.0, GPL, or any other standard license.
+
+SCOPE
+-----
+This license applies only to original documentation and original materials
+for which the person or entity granting this license (the "Licensor") owns or
+controls the necessary copyrights. It does not automatically apply to any
+third-party runtime, executable, DLL, library, certificate, private key,
+trademark, or other separately owned material included in the archive.
+
+LIMITED PERMISSION
+------------------
+Subject to the conditions below, the Licensor grants the recipient a
+revocable, non-exclusive, non-transferable, non-sublicensable permission to:
+
+1. read and internally review the covered materials;
+2. use covered materials solely for non-production, isolated-lab evaluation;
+3. make reasonable internal copies required for that evaluation.
+
+CONDITIONS
+----------
+The recipient must:
+
+1. use the materials only with software, test accounts, systems, and data that
+the recipient owns or is expressly authorized in writing to test;
+2. not use the materials to bypass, falsify, defeat, or evade a third party's
+license, activation, subscription, payment, credit, quota, entitlement,
+authentication, or access-control mechanism;
+3. not intercept, redirect, decrypt, modify, or impersonate communications with
+third-party services without explicit written authorization from the service
+owner;
+4. not install included certificates or trust anchors on a personal,
+production, or shared computer;
+5. not deploy the materials as a persistent service, startup task, or
+production component;
+6. not publish, redistribute, or expose private keys, credentials, dumps,
+logs, or other sensitive material;
+7. preserve all applicable third-party notices and comply separately with the
+licenses governing third-party components;
+8. not remove this license notice from copies of the covered materials.
+
+NO GRANT FOR THIRD-PARTY MATERIALS
+---------------------------------
+No permission is granted by this license to use or distribute software,
+firmware, trademarks, certificates, private keys, or other materials owned by
+third parties. Those materials remain subject to their own rights and terms.
+
+NO WARRANTY
+-----------
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE COVERED MATERIALS ARE
+PROVIDED "AS IS", WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
+NON-INFRINGEMENT, SECURITY, OR ACCURACY.
+
+LIMITATION OF LIABILITY
+-----------------------
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR SHALL NOT BE
+LIABLE FOR ANY CLAIM, DAMAGES, LOSS OF DATA, SYSTEM DAMAGE, SECURITY INCIDENT,
+BUSINESS INTERRUPTION, OR OTHER LIABILITY ARISING FROM USE OR INABILITY TO
+USE THE COVERED MATERIALS.
+
+TERMINATION
+-----------
+This permission terminates automatically if the recipient breaches any
+condition above. Upon termination, the recipient must stop using and destroy
+copies of the covered materials, except where retention is required by law.
+
+RIGHTS HOLDER CONFIRMATION
+--------------------------
+This file is a proposed license template. It becomes an actual grant only when
+used by a rights holder who has authority to license the covered materials.
+If the distributor cannot establish that authority, no license grant should
+be inferred from this file.

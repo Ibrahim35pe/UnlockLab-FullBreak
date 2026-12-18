@@ -1,0 +1,9 @@
+SHA-256 hashes of selected files in the originally uploaded UnlockLab-FullBreak.zip
+These hashes identify exact bytes only; they do not prove safety or authenticity.
+
+7fca63d90cc85f27ffa899f57ed3a6c163a670580183a88e06889afd32c77cea  test_target.exe
+c415da07474d1a862bf0b8059adf2b7371c9664e7cb392d312e8c4b644af7c54  bin/x86/unlocklab_core.dll
+1a28076b4b68292e4640d25da24ce8001c05a395f4d17e18f60387eccd15d3f9  bin/x86/unlocklab_launch.exe
+c0a35a3245ead444f855e16a872e28083e014f8ddd6e6de6b24adba694c930db  bin/x64/unlocklab_core.dll
+af14a12ce8815f1023fef0fe806b81b61139430129f8e0d4971200523148a7d8  bin/x64/unlocklab_launch.exe
+3e1c29dfc186b82053e1cd36d444639fc2a334fa21868cd15063f3cf8b661f1d  certs/ca.crt
